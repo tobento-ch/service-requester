@@ -31,7 +31,7 @@ class AcceptHeader
      * @param string $acceptHeaderLine
      */
     public function __construct(
-        protected string $acceptHeaderLine
+        string $acceptHeaderLine
     ) {
         $this->parseAcceptHeaderLine($acceptHeaderLine);
     }
