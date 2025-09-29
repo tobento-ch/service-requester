@@ -23,7 +23,7 @@ composer require tobento/service-requester
 
 ## Requirements
 
-- PHP 8.0 or greater
+- PHP 8.4 or greater
 
 ## Highlights
 
@@ -40,7 +40,7 @@ use Tobento\Service\Requester\RequesterInterface;
 use Nyholm\Psr7\Factory\Psr17Factory;
 
 // Any PSR-7 server request
-$serverRequest = (new Psr17Factory())->createServerRequest(
+$serverRequest = new Psr17Factory()->createServerRequest(
     method: 'GET',
     uri: 'https://example.com',
 );
