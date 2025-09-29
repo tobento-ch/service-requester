@@ -263,7 +263,7 @@ class RequesterTest extends TestCase
     {
         $body = new class() implements JsonSerializable {
 
-            public function jsonSerialize() {
+            public function jsonSerialize(): mixed {
                 return ['foo' => 'foo'];
             }
         };
@@ -290,7 +290,7 @@ class RequesterTest extends TestCase
     {
         $body = new class() implements IteratorAggregate {
 
-            public function getIterator() {
+            public function getIterator(): \Traversable {
                 return new ArrayIterator(['foo' => 'foo']);
             }
         };
@@ -410,7 +410,7 @@ class RequesterTest extends TestCase
     {
         $body = new class() implements JsonSerializable {
 
-            public function jsonSerialize() {
+            public function jsonSerialize(): mixed {
                 return ['foo' => 'foo'];
             }
         };
@@ -436,7 +436,7 @@ class RequesterTest extends TestCase
     {
         $body = new class() implements IteratorAggregate {
 
-            public function getIterator() {
+            public function getIterator(): Traversable {
                 return new ArrayIterator(['foo' => 'foo']);
             }
         };
